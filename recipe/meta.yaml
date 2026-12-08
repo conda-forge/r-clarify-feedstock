@@ -1,4 +1,4 @@
-{% set version = "0.2.3" %}
+{% set version = "0.2.4" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/clarify_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/clarify/clarify_{{ version }}.tar.gz
-  sha256: 7cb3256e73542db1328b0237f8f0541e165fa260ec56b3e2588e73a434819ec0
+  sha256: 5f8932fd1f40d21f49abc1a51dc54ed33763edc192c0ab059f3ff7e5f933f680
 
 build:
   number: 0
