@@ -3,7 +3,7 @@
 
 package:
   name: r-clarify
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5f8932fd1f40d21f49abc1a51dc54ed33763edc192c0ab059f3ff7e5f933f680
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
